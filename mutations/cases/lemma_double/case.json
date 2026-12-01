@@ -1,0 +1,1 @@
+{"target": "lemma_double_even", "strengthen": "n == 0", "sig_type": ["nat", "int"]}

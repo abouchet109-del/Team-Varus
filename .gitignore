@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+# generated mutants and run artefacts
+mutants_out/
+runs/
+*.log
+# Verus / Rust build output
+target/
+.verus-log/
+# secrets
+.env
+*.key
+niche-ia/

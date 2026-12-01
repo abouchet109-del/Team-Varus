@@ -1,0 +1,1 @@
+{"target": "incr", "spec_fn": "inv", "strengthen": "old(self).value == 0", "sig_type": ["&mut self", "&self"], "early_return": "return;"}

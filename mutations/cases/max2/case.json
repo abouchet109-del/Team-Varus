@@ -1,0 +1,1 @@
+{"target": "max2", "strengthen": "a == b", "sig_type": ["u64", "u32"], "early_return": "return a;"}

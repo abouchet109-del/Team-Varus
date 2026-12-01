@@ -1,0 +1,1 @@
+{"target": "is_sorted", "spec_fn": "sorted", "strengthen": "v.len() < 2", "sig_type": ["u64", "u32"], "early_return": "return true;"}

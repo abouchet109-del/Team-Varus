@@ -1,0 +1,1 @@
+{"target": "find", "strengthen": "v.len() == 0", "sig_type": ["u64", "u32"], "early_return": "return v.len();"}
